@@ -1,0 +1,10 @@
+Product,Category,Sales,Profit,Month
+Laptop,Electronics,50000,8000,Jan
+Phone,Electronics,30000,5000,Jan
+Tablet,Electronics,20000,3000,Jan
+Laptop,Electronics,55000,9000,Feb
+Phone,Electronics,32000,5500,Feb
+Tablet,Electronics,21000,3200,Feb
+Laptop,Electronics,60000,10000,Mar
+Phone,Electronics,35000,6000,Mar
+Tablet,Electronics,25000,4000,Mar
